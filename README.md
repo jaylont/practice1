@@ -1,6 +1,6 @@
-# :earth_americas: GDP dashboard template
+# :earth_americas: Recognition of MNIST Handwriting
 
-A simple Streamlit app showing the GDP of different countries in the world.
+A simple Streamlit app showing my lab working with MNIST Handwriting.
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-dashboard-template.streamlit.app/)
 
